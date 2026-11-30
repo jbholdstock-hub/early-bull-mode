@@ -1,53 +1,53 @@
 {
-  "last_updated": "2026-11-23 03:19 UTC",
+  "last_updated": "2026-11-30 03:49 UTC",
   "leading_etfs": [
     {
       "ticker": "XLP",
       "name": "Consumer Staples",
-      "price": 90.46,
-      "return_3m": 6.56,
+      "price": 92.68,
+      "return_3m": 9.42,
       "status": "leading",
       "rank": 1
     },
     {
       "ticker": "XLV",
       "name": "Healthcare",
-      "price": 177.24,
-      "return_3m": 3.95,
+      "price": 184.2,
+      "return_3m": 6.72,
       "status": "leading",
       "rank": 2
     },
     {
-      "ticker": "XLU",
-      "name": "Utilities",
-      "price": 42.69,
-      "return_3m": 0.64,
+      "ticker": "XLY",
+      "name": "Consumer Discretionary",
+      "price": 119.97,
+      "return_3m": 3.24,
       "status": "leading",
       "rank": 3
     }
   ],
   "improving_etfs": [
     {
-      "ticker": "XLE",
-      "name": "Energy",
-      "price": 60.51,
-      "return_3m": -2.89,
+      "ticker": "XLU",
+      "name": "Utilities",
+      "price": 43.73,
+      "return_3m": 2.37,
       "status": "improving",
       "rank": 4
     },
     {
       "ticker": "XLRE",
       "name": "Real Estate",
-      "price": 42.46,
-      "return_3m": -3.74,
+      "price": 44.14,
+      "return_3m": 0.59,
       "status": "improving",
       "rank": 5
     },
     {
-      "ticker": "XLY",
-      "name": "Consumer Discretionary",
-      "price": 112.46,
-      "return_3m": -3.84,
+      "ticker": "XLB",
+      "name": "Materials",
+      "price": 52.15,
+      "return_3m": -0.44,
       "status": "improving",
       "rank": 6
     }
@@ -56,88 +56,88 @@
     {
       "ticker": "XLP",
       "name": "Consumer Staples",
-      "price": 90.46,
-      "return_3m": 6.56,
+      "price": 92.68,
+      "return_3m": 9.42,
       "status": "leading",
       "rank": 1
     },
     {
       "ticker": "XLV",
       "name": "Healthcare",
-      "price": 177.24,
-      "return_3m": 3.95,
+      "price": 184.2,
+      "return_3m": 6.72,
       "status": "leading",
       "rank": 2
     },
     {
-      "ticker": "XLU",
-      "name": "Utilities",
-      "price": 42.69,
-      "return_3m": 0.64,
+      "ticker": "XLY",
+      "name": "Consumer Discretionary",
+      "price": 119.97,
+      "return_3m": 3.24,
       "status": "leading",
       "rank": 3
     },
     {
-      "ticker": "XLE",
-      "name": "Energy",
-      "price": 60.51,
-      "return_3m": -2.89,
+      "ticker": "XLU",
+      "name": "Utilities",
+      "price": 43.73,
+      "return_3m": 2.37,
       "status": "improving",
       "rank": 4
     },
     {
       "ticker": "XLRE",
       "name": "Real Estate",
-      "price": 42.46,
-      "return_3m": -3.74,
+      "price": 44.14,
+      "return_3m": 0.59,
       "status": "improving",
       "rank": 5
     },
     {
-      "ticker": "XLY",
-      "name": "Consumer Discretionary",
-      "price": 112.46,
-      "return_3m": -3.84,
+      "ticker": "XLB",
+      "name": "Materials",
+      "price": 52.15,
+      "return_3m": -0.44,
       "status": "improving",
       "rank": 6
     },
     {
       "ticker": "XLF",
       "name": "Financials",
-      "price": 54.57,
-      "return_3m": -5.74,
+      "price": 57.16,
+      "return_3m": -2.05,
       "status": "weakening",
       "rank": 7
     },
     {
-      "ticker": "XLB",
-      "name": "Materials",
-      "price": 48.34,
-      "return_3m": -8.68,
+      "ticker": "XLE",
+      "name": "Energy",
+      "price": 61.67,
+      "return_3m": -4.0,
       "status": "weakening",
       "rank": 8
     },
     {
       "ticker": "XLC",
       "name": "Communication Services",
-      "price": 100.03,
-      "return_3m": -11.18,
+      "price": 107.48,
+      "return_3m": -4.89,
       "status": "weakening",
       "rank": 9
     },
     {
       "ticker": "XLI",
       "name": "Industrials",
-      "price": 156.37,
-      "return_3m": -11.49,
+      "price": 165.56,
+      "return_3m": -4.9,
       "status": "lagging",
       "rank": 10
     },
     {
       "ticker": "XLK",
       "name": "Technology",
-      "price": 149.01,
-      "return_3m": -19.66,
+      "price": 160.15,
+      "return_3m": -13.78,
       "status": "lagging",
       "rank": 11
     }
